@@ -1,0 +1,7 @@
+﻿tunnel: 0d7e97ba-59b7-43a2-9159-873b4c5057e6
+credentials-file: C:\promailerlove\.cloudflared\0d7e97ba-59b7-43a2-9159-873b4c5057e6.json
+
+ingress:
+  - hostname: promailer.promailer.cfargotunnel.com
+    service: http://localhost:3000
+  - service: http_status:404
